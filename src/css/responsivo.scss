@@ -1,0 +1,205 @@
+@media screen and (min-width:401px) and (max-width:1310px) {
+    .navbar{
+        position: relative;
+
+        .logo{
+            flex: 100%;
+            margin: 0;
+            text-align: center;
+        }
+
+        .menu{
+            display: none;
+        }
+
+        .mobileNavBar{
+            display: inline-block;
+            
+            a{
+                text-decoration: none;
+            }
+        }
+    }
+
+    header{
+        padding-top: 50px;
+
+        .headline{
+            flex: 100%;
+            margin: 5%;
+            text-align: center;
+
+            p{
+                text-align: center;
+            }
+        }
+
+        .img-headline{
+            flex: 100%;
+            margin: 5%;
+            text-align: center;
+        }
+    }
+
+    .card{
+        min-width: 100%;
+    }
+
+    .card-static{
+        min-width: 100%;
+    }
+
+    footer{
+        height: 500px;
+    }
+
+    .whats{
+        display: none;
+    }
+}
+
+@media screen and (min-width:2200px) {
+    body{
+        font-size: 30px;
+    }
+
+    .navbar{
+        .menu{
+            a{
+                font-size: 30px;
+            }
+        }
+    }
+
+    header{
+        .headline{
+            .firstH2{
+                font-size: 50px;
+            }
+        }
+    }
+
+    main{
+        .main{
+            .form-container{
+                img{
+                    width: 150px;
+                    height: 150px;
+                }
+                form{
+                    font-size: 40px;
+
+                    input{
+                        font-size: 40px;
+                    }
+
+                    textarea{
+                        font-size: 40px;
+                    }
+                }
+            }
+        }
+    }
+
+    footer{
+        height: 600px;
+
+        .logo-rodape{
+            .aplicativo{
+                font-size: 60px;
+            }
+        }
+    }
+
+}
+
+@media screen and (max-width:400px) {
+    body{
+        font-size: 15px;
+    }
+
+    .navbar{
+        position: relative;
+
+        .logo{
+            margin: 0;
+            text-align: center;
+        }
+
+        .menu{
+            display: none;
+        }
+
+        .mobileNavBar{
+            display: inline-block;
+            
+            a{
+                text-decoration: none;
+            }
+        }
+    }
+
+    header{
+        margin-top: 30px;
+        padding-top: 20px;
+
+        .headline{
+            margin: 5%;
+            text-align: center;
+
+            p{
+                text-align: center;
+            }
+
+            .firstH2{
+                letter-spacing: 5px;
+            }
+
+            .secondH2{
+                font-size: 30px;
+            }
+        }
+
+        .img-headline{
+            img{
+                width: 100%;
+                margin-left: 10%;
+            }
+        }
+    }
+
+    main{
+        display: flex;
+        flex-flow: column wrap;
+        margin: 0;
+
+        h2{
+            font-size: 25px;
+        }
+    }
+
+    .card{
+        min-width: 100%;
+    }   
+
+    .card-static{
+        min-width: 100%;
+    }
+
+    input{
+        max-width: 90%;
+    }
+
+    footer{
+        height: 400px;
+        width: 100%;       
+
+        .logo-rodape{
+            padding: 50px;
+        }
+    }
+
+    .whats{
+        display: none;
+    }
+}

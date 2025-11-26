@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Um site feito com SuperCSS">
+    <meta name="keywords" content="Agencia Digital, CSS, HTML, SuperCSS, SCSS">
+    <link rel="stylesheet" href="./src/css/estilo.css">
+    <link rel="stylesheet" href="./src/css/responsivo.css">
+    <title>FinTrack - App Financeiro</title>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="./src/img/logo.bmp" alt="logo">
+        </div>
+        <div class="menu">
+            <a href="./index.html">Home</a>
+            <a href="./sobre.html">Sobre</a>
+            <a href="./contato.html">Contato</a>
+            <a id="botao" href="#">Download</a>
+        </div>
+        <div class="mobileNavBar">
+            <a href="./index.html">Home</a>
+            <a href="./sobre.html">Sobre</a>
+        </div>
+    </nav>
+    <main>
+        <h2>Formulário para contato</h2>
+        <div class="main">
+            <div class="form-container">
+                <img src="./src/img/contact-form.png">
+                <div class="card-text">
+                    <h3>Leremos sua mensagem</h3>
+                    <p>Se você tem alguma dúvida sobre o FinTrack, encontrou um bug ou deseja compartilhar sugestões,
+                        este é o espaço certo. Nosso objetivo é melhorar continuamente a experiência de quem usa o
+                        aplicativo para organizar as finanças domésticas. Preencha o formulário abaixo e nos conte como
+                        podemos ajudar. Sua participação é essencial para que o FinTrack se torne cada vez mais útil e
+                        confiável no dia a dia.</p>
+                    <br>
+                    <form action="">
+                        <label for="name">Nome:</label>
+                        <input type="text" id="name" required placeholder="Digite seu nome">
+                        <br><br>
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" required placeholder="Digite seu email">
+                        <br><br>
+                        <label for="message">Mensagem:</label>
+                        <br>
+                        <textarea name="message" id="message" placeholder="Digite sua mensagem"
+                            style="width: 70%; height: 200px;" required></textarea>
+                        <br>
+                        <button>Enviar</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="logo-rodape">
+            <h2 class="aplicativo">FinTrack</h2>
+            <p>Um site feito com HTML, CSS e SuperCSS!</p>
+        </div>
+        <b>© Todos os direitos reservados.</b>
+    </footer>
+    <a class="whats" target="_blank"
+        href="https://api.whatsapp.com/send?phone=5581995079661&text=Ol%C3%A1%20peguei%20seu%20contato%20no%20site"><img
+            style="width: 100px;" src="./src/img/whats.png"></a>
+</body>
+
+</html>

@@ -1,0 +1,146 @@
+@media screen and (min-width: 401px) and (max-width: 1310px) {
+  .navbar {
+    position: relative;
+  }
+  .navbar .logo {
+    flex: 100%;
+    margin: 0;
+    text-align: center;
+  }
+  .navbar .menu {
+    display: none;
+  }
+  .navbar .mobileNavBar {
+    display: inline-block;
+  }
+  .navbar .mobileNavBar a {
+    text-decoration: none;
+  }
+  header {
+    padding-top: 50px;
+  }
+  header .headline {
+    flex: 100%;
+    margin: 5%;
+    text-align: center;
+  }
+  header .headline p {
+    text-align: center;
+  }
+  header .img-headline {
+    flex: 100%;
+    margin: 5%;
+    text-align: center;
+  }
+  .card {
+    min-width: 100%;
+  }
+  .card-static {
+    min-width: 100%;
+  }
+  footer {
+    height: 500px;
+  }
+  .whats {
+    display: none;
+  }
+}
+@media screen and (min-width: 2200px) {
+  body {
+    font-size: 30px;
+  }
+  .navbar .menu a {
+    font-size: 30px;
+  }
+  header .headline .firstH2 {
+    font-size: 50px;
+  }
+  main .main .form-container img {
+    width: 150px;
+    height: 150px;
+  }
+  main .main .form-container form {
+    font-size: 40px;
+  }
+  main .main .form-container form input {
+    font-size: 40px;
+  }
+  main .main .form-container form textarea {
+    font-size: 40px;
+  }
+  footer {
+    height: 600px;
+  }
+  footer .logo-rodape .aplicativo {
+    font-size: 60px;
+  }
+}
+@media screen and (max-width: 400px) {
+  body {
+    font-size: 15px;
+  }
+  .navbar {
+    position: relative;
+  }
+  .navbar .logo {
+    margin: 0;
+    text-align: center;
+  }
+  .navbar .menu {
+    display: none;
+  }
+  .navbar .mobileNavBar {
+    display: inline-block;
+  }
+  .navbar .mobileNavBar a {
+    text-decoration: none;
+  }
+  header {
+    margin-top: 30px;
+    padding-top: 20px;
+  }
+  header .headline {
+    margin: 5%;
+    text-align: center;
+  }
+  header .headline p {
+    text-align: center;
+  }
+  header .headline .firstH2 {
+    letter-spacing: 5px;
+  }
+  header .headline .secondH2 {
+    font-size: 30px;
+  }
+  header .img-headline img {
+    width: 100%;
+    margin-left: 10%;
+  }
+  main {
+    display: flex;
+    flex-flow: column wrap;
+    margin: 0;
+  }
+  main h2 {
+    font-size: 25px;
+  }
+  .card {
+    min-width: 100%;
+  }
+  .card-static {
+    min-width: 100%;
+  }
+  input {
+    max-width: 90%;
+  }
+  footer {
+    height: 400px;
+    width: 100%;
+  }
+  footer .logo-rodape {
+    padding: 50px;
+  }
+  .whats {
+    display: none;
+  }
+}/*# sourceMappingURL=responsivo.css.map */
